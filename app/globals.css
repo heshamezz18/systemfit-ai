@@ -57,6 +57,9 @@
 .case-card--featured{grid-column:span 2;display:grid;grid-template-columns:1.07fr 1fr}
 .case-card-media{display:block;position:relative;overflow:hidden;background:#0d2436;min-height:290px}
 .case-card--featured .case-card-media{min-height:440px}
+.case-card-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.study-hero-img{width:100%;height:100%;object-fit:cover;display:block}
+.study-cover-img{width:100%;display:block}
 .case-card-media-arrow{position:absolute;right:19px;top:19px;background:#d8fbff;color:#0a4556;border-radius:50%;height:38px;width:38px;display:grid;place-items:center;transition:transform .2s}
 .case-card:hover .case-card-media-arrow{transform:rotate(45deg)}
 .case-card-body{padding:32px;display:flex;flex-direction:column;flex:1}
