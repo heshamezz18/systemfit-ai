@@ -10,6 +10,7 @@ export type CaseStudy = {
   stack: string[];
   art: 'reports' | 'lims' | 'archive' | 'system' | 'receipts';
   demoUrl?: string;
+  image?: string;
   highlightLabel: string;
   highlight: string;
   challenge: string;
@@ -152,6 +153,32 @@ export const caseStudies: CaseStudy[] = [
       {figure:'MVP',label:'Working end-to-end application',note:'Next.js, Gemini API, Supabase and Vercel'},
       {figure:'Human review',label:'Approval before saving',note:'Extracted fields remain editable'},
       {figure:'Excel',label:'Expense data export',note:'Further automation and client-specific formatting remain in development'},
+    ],
+  },
+  {
+    id:'conference-relay', number:'06', slug:'conference-relay-system', category:'CONFERENCE & EVENT SOFTWARE', art:'system',
+    title:'Conference Relay System', shortTitle:'Conference Relay',
+    tagline:'From conference-floor chaos to every lecture in its place.',
+    description:'Built by Hesham Ezz from real conference operations, Conference Relay connects the Presentation Desk and the Podium over a local network — no internet needed — and keeps every lecture organized by hall, session and speaker.',
+    stack:['Node.js','Local Network','Windows Desktop App','PowerPoint Integration'],
+    image:'/media/conference-relay-cover.jpg',
+    highlightLabel:'NO INTERNET NEEDED', highlight:'Desk ⇄ Podium on LAN',
+    challenge:'A speaker walks in five minutes before his session, presentation on a USB stick, and his session just moved to another hall. Copying files between laptops and hunting for the right lecture costs the minutes a live conference does not have.',
+    workflow:'Conference teams already run a Presentation Desk and a Podium laptop on the same local network, with halls, sessions and speakers changing up to the last minute. The system had to fit that floor, not replace it.',
+    solution:'Create conferences with cover, halls, sessions and speakers in minutes. Drag presentations straight from USB into the right session, move any session to any hall in seconds, and open the lecture on the podium — the timer starts by itself, floating over PowerPoint without interrupting the speaker, with a 2-minute warning, a clear Time Is Over screen, and remote pause, resume and reset.',
+    distinctive:'Built from real conference floors, for the people running them: no internet, no cloud, no file hunting — the podium always sees the right lecture, ready.',
+    before:['Speaker arrives with a USB stick minutes before the session','Copy the file to the podium laptop and find its place','Session moves halls and the lecture is in the wrong room','Timekeeping depends on signals and guesswork'],
+    after:['Drag the presentation from USB into the right session','Move the whole session to any hall in seconds','Podium opens the lecture and the timer starts by itself','2-minute warning and Time Is Over screen, controlled remotely'],
+    steps:[
+      {title:'Start on the conference floor',description:'Translate years of AV and conference operations into the exact Desk-to-Podium workflow.'},
+      {title:'Connect without internet',description:'Desk and Podium laptops talk over the local network and switch already in the hall.'},
+      {title:'Build the relay',description:'Halls, sessions, speakers, USB intake, hall moves, floating timer and remote control in one system.'},
+      {title:'Package as a desktop app',description:'A native Windows app with Desk and Podium modes, helpers built in, ready for the next congress.'},
+    ],
+    outcomes:[
+      {figure:'Seconds',label:'Session moved to another hall',note:'Lectures and speakers move together'},
+      {figure:'Auto',label:'Timer starts on open',note:'Floating over PowerPoint, 2-minute warning'},
+      {figure:'0',label:'Internet required',note:'Runs entirely on the local network'},
     ],
   },
 ];
